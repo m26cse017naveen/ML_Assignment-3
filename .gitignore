@@ -1,0 +1,21 @@
+# Data files
+data/cifar-10-batches-py/
+data/cifar-10-python.tar.gz
+
+# Model weights
+*.pth
+*.pt
+results/checkpoints/*.pth
+results/checkpoints/*.pt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Virtualenv
+venv/
+env/
+.env
