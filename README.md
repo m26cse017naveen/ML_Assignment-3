@@ -5,7 +5,7 @@
 **Roll Number**: M26CSE017  
 **Department**: Computer Science and Engineering, Indian Institute of Technology Jodhpur  
 **Email**: m26cse017@iitj.ac.in  
-**Repository**: [https://github.com/m26cse017naveen/ML_Assignment_3](https://github.com/m26cse017naveen/ML_Assignment_3)  
+**Repository**: [https://github.com/m26cse017naveen/ML_Assignment-3](https://github.com/m26cse017naveen/ML_Assignment-3)  
 **Submission Document**: `report/report.pdf` (CVPR 2-Column Format, 8 Pages)
 
 ---
